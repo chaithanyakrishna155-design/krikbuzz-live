@@ -1,0 +1,281 @@
+
+/* ADMIN DASHBOARD */
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    #123b2a,
+    #152236
+  );
+  border: 1px solid #264437;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.admin-header svg {
+  color: #4ade80;
+  flex-shrink: 0;
+}
+
+.admin-header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.admin-header p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.admin-dashboard .details-panel {
+  margin-bottom: 25px;
+}
+
+.admin-dashboard .details-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.admin-dashboard .details-panel h2 svg {
+  color: #4ade80;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+  width: 100%;
+  background: #0b1220;
+  border: 1px solid #334155;
+  color: #f1f5f9;
+  padding: 14px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+  border-color: #4ade80;
+}
+
+.admin-form textarea {
+  resize: vertical;
+}
+
+.admin-form .primary-button,
+.admin-match-info .primary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.admin-match-info {
+  margin-top: 25px;
+  background: #0b1220;
+  padding: 22px;
+  border: 1px solid #263449;
+  border-radius: 12px;
+}
+
+.admin-match-info h3 {
+  font-size: 19px;
+}
+
+.admin-score-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid #263449;
+}
+
+.admin-score-row strong {
+  color: #4ade80;
+}
+
+.admin-match-info .primary-button {
+  margin-top: 20px;
+}
+
+.admin-current-score {
+  background: #102c22;
+  border: 1px solid #24533d;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.admin-current-score span {
+  display: block;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.admin-current-score strong {
+  display: block;
+  color: #4ade80;
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.admin-current-score p {
+  color: #94a3b8;
+}
+
+.admin-run-buttons {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.run-button {
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+  padding: 18px 5px;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.run-button.selected {
+  background: #22c55e;
+  color: #052e16;
+  border-color: #22c55e;
+}
+
+.admin-form .admin-wicket {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  background: #381c25;
+  color: #fca5a5;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #71313e;
+}
+
+.admin-wicket input {
+  width: 20px;
+  height: 20px;
+  accent-color: #ef4444;
+}
+
+.admin-action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 25px;
+  border-top: 1px solid #334155;
+}
+
+.admin-action-buttons button {
+  flex: 1;
+  padding: 15px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.second-innings-button {
+  background: #1e3a5f;
+  color: #93c5fd;
+  border: 1px solid #315581;
+}
+
+.complete-match-button {
+  background: #512329;
+  color: #fca5a5;
+  border: 1px solid #81363f;
+}
+
+.admin-dashboard button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.admin-nav-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #153b29;
+  color: #4ade80;
+  border: 1px solid #24533d;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+@media (max-width: 650px) {
+  .admin-header {
+    padding: 20px;
+  }
+
+  .admin-header h1 {
+    font-size: 23px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-run-buttons {
+    gap: 5px;
+  }
+
+  .run-button {
+    padding: 12px 4px;
+    font-size: 17px;
+  }
+
+  .admin-action-buttons {
+    flex-direction: column;
+  }
+
+  .admin-score-row {
+    flex-wrap: wrap;
+  }
+}
